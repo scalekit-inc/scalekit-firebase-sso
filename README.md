@@ -19,7 +19,7 @@ Scalekit provides auth and actions on behalf of users, with 1,100+ connectors an
 <p align="center">
   <a href="https://www.npmjs.com/package/@scalekit-sdk/node"><img src="https://img.shields.io/npm/v/@scalekit-sdk/node.svg" alt="npm version"></a>
   <a href="https://github.com/scalekit-inc/scalekit-firebase-sso/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://docs.scalekit.com/integrations/firebase"><img src="https://img.shields.io/badge/docs-Firebase%20Integration-blue" alt="Firebase Integration Guide"></a>
+  <a href="https://docs.scalekit.com/guides/integrations/auth-systems/firebase/"><img src="https://img.shields.io/badge/docs-Firebase%20Integration-blue" alt="Firebase Integration Guide"></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ Firebase and Scalekit can be integrated in multiple ways depending on what you p
 
 ### Option 1: Configure Scalekit as an OIDC Provider on Firebase
 1. If you are already using Firebase Identity Platform, then this method will be the easiest to implement. All you need to do is configure Scalekit as an OIDC Provider in your Firebase Console and instruct Firebase to choose this provider whenever your customers want to login via SSO. 
-2. This documentation clearly articulates how to configure Scalekit as an OpenID provider with Firebase. <https://docs.scalekit.com/integrations/firebase>
+2. This documentation clearly articulates how to configure Scalekit as an OpenID provider with Firebase. <https://docs.scalekit.com/guides/integrations/auth-systems/firebase/>
 3. In the App.js file, you can follow - signInwithScalekit() to see how this works.
 
 ### Option 2: Direct SSO Implementation with Custom Tokens on Firebase
@@ -56,6 +56,11 @@ The sample app is structured in two parts
 ### Express Backend Server:
 - This backend server handles the routes to integrate with Scalekit, fetch the user profile, create custom token with firebase and all the other backend functionalities. 
 - If you choose Option 2 to integrate Scalekit directly with your backend application - you need to run both the React App and Backend Server 
+
+```bash
+git clone https://github.com/scalekit-inc/scalekit-firebase-sso.git
+cd scalekit-firebase-sso
+```
 
 ## Running the React App
 
@@ -89,7 +94,7 @@ npm run dev
 
   - 📚 [Scalekit Documentation](https://docs.scalekit.com)
   - 🔧 [API Reference](https://docs.scalekit.com/apis/)
-  - 🚀 [Full Stack Auth Quickstart](https://docs.scalekit.com/fsa/quickstart/)
+  - 🚀 [Full Stack Auth Quickstart](https://docs.scalekit.com/authenticate/fsa/quickstart/)
   - 💬 [Community Examples](https://github.com/orgs/scalekit-developers/repositories)
   - ⚡ [Firebase Documentation](https://firebase.google.com/docs)
   - 🔥 [Firebase Identity Platform](https://firebase.google.com/docs/auth)
